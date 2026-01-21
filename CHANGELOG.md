@@ -1,5 +1,11 @@
 ## [Unreleased]
 
+## [0.5.0] - 2026-01-21
+
+- Update supported versions ([#8](https://github.com/infinum/money_with_date/pull/8))
+
+**Breaking**: drops support for Ruby 3.0
+
 ## [0.4.0] - 2024-09-06
 
 - Update supported versions ([#7](https://github.com/infinum/money_with_date/pull/7))
