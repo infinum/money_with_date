@@ -1,6 +1,6 @@
 ## [Unreleased]
 
-## [0.5.0] - 2026-01-21
+## [0.5.0] - 2026-07-06
 
 - Update supported versions ([#8](https://github.com/infinum/money_with_date/pull/8))
 
