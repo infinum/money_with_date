@@ -12,7 +12,8 @@ money_rails_version = ENV.fetch("MONEY_RAILS_VERSION", nil)
 version_refs = {
   "1.15.0" => "4d05fee299765e85ebf31282cbb491c5b2beb609",
   "2.0.0" => "5332813ff35a11c7aaf77810163081eedc20a55f",
-  "3.0.0" => "6638e4af6037c3e41318217c915e901c4e074407"
+  "3.0.0" => "6638e4af6037c3e41318217c915e901c4e074407",
+  "3.1.0" => "4b89be729ea2701acbcba37217a284a023c86e42"
 }
 
 archive_folder_path = "tmp"
