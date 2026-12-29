@@ -8,7 +8,7 @@ require "active_record"
 ActiveRecord::Base.establish_connection(adapter: "sqlite3", database: ":memory:")
 
 MoneyRails::Hooks.init
-MoneyWithDate::Hooks.init
+MoneyWithDate::Hooks.init if MoneyWithDate::Hooks.init?
 
 ActiveRecord::Schema.define do
   create_table :products, force: true do |t|
